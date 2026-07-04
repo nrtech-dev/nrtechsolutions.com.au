@@ -5,9 +5,14 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class HomeController {
-	@GetMapping("/")
+//	@GetMapping("/")
+//	public String home() {
+//		return "Welcome to NR Tech Solutions Pty Ltd";
+//	}
+	
+	@GetMapping("/health")
 	public String home() {
-		return "Welcome to NR Tech Solutions Pty Ltd";
+		return "success";
 	}
 
 }
